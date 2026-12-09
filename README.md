@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Rayan Ahmad
 
-### Full Stack Developer | DevOps Engineer | Cloud Enthusiast
+### | DevOps Engineer | Cloud Enthusiast |  Full Stack Developer
 
 Building scalable, secure, and production-ready web applications with modern technologies.
 
